@@ -1,0 +1,17 @@
+[0] (500,332)<div  />
+	25:00
+	focus
+	session
+	[1] (444,405)<button class='p-3 rounded-full bg-[#2A2A2A] text-gray-400 hover:text-white hover:scale-110 transition-all active:scale-95' />
+	[2] (500,405)<button class='p-5 rounded-full bg-[#FF7E9F] text-white shadow-xl hover:scale-110 transition-all active:scale-95 flex items-center justify-center' />
+	Weekly Focus
+	월
+	화
+	수
+	목
+	금
+	토
+	일
+	Made with
+	❤
+	by 코다리

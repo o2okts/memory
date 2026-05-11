@@ -1,0 +1,7 @@
+# Task: Verify Weekly Focus Visualization
+
+- [ ] Open http://localhost:5173/ and locate "Weekly Focus" section.
+- [ ] Verify bars for 월, 화, 수, 목, 금, 토, 일 are present.
+- [ ] Verify hover tooltip shows "min".
+- [ ] Verify today's bar (Monday/월) is highlighted in pink.
+- [ ] Return summary of findings.

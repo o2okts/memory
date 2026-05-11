@@ -1,0 +1,9 @@
+# Pomodoro Timer Verification Plan
+
+- [ ] Open http://localhost:5173/
+- [ ] Verify "Cute Pomodoro" text
+- [ ] Verify initial timer (25:00)
+- [ ] Test Play button (countdown)
+- [ ] Test Pause button (stop)
+- [ ] Test Break button (switch to 05:00, color change)
+- [ ] Verify "cute" design (rounded corners, dark theme)
